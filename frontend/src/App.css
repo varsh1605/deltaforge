@@ -1,0 +1,103 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* MAIN CONTAINER */
+.container {
+  max-width: 850px;
+  width: 100%;
+  margin: auto;
+  padding: 30px;
+}
+
+/* CENTERED HEADER */
+.main-title {
+  text-align: center;
+  font-size: 3rem;
+  margin-bottom: 40px;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* TOP → BOTTOM FLOW */
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* COMMON CARD */
+.card {
+  background: #fff;
+  color: #333;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  padding: 30px;
+}
+
+/* ANALYZER */
+.card label {
+  display: block;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.card input[type="file"],
+.card textarea,
+.card input[type="text"] {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* BUTTON */
+.card button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  background: #6a11cb;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #2575fc;
+}
+
+/* RESULT BOX */
+.result-box {
+  margin-top: 20px;
+  text-align: left;
+  background: #f0f0f0;
+  padding: 15px;
+  border-radius: 10px;
+  white-space: pre-wrap;
+}
+
+/* CHATBOT */
+.chatbot h2 {
+  margin-bottom: 15px;
+}
+
+.chat-box {
+  background: #f7f7f7;
+  border-radius: 10px;
+  padding: 15px;
+  max-height: 250px;
+  overflow-y: auto;
+  margin-bottom: 15px;
+}
+
+.chat-line {
+  font-size: 0.95rem;
+}
